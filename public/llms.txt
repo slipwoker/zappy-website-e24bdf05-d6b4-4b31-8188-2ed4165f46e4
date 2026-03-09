@@ -1,0 +1,75 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Discover premium ant farms and live queen ants for sale. Start your ant keeping journey with complete setups designed for hobbyists and educators.
+
+### Learn
+https://example.com/learn
+Learn how to care for ant colonies with our comprehensive guides. From beginner basics to advanced techniques, become an expert ant keeper today.
+
+### Contact
+https://example.com/contact
+Have questions about ant farms or live queen ants? Our ant keeping specialists are here to help. Reach out for personalized guidance and support.
+
+### Products
+https://example.com/products
+Our Products - COLONY X
+
+### Cart
+https://example.com/cart
+Your Cart
+
+### Checkout
+https://example.com/checkout
+Checkout
+
+### Login
+https://example.com/login
+Customer Login
+
+### Account
+https://example.com/account
+My Account
+
+### Order Success
+https://example.com/order-success
+Thank you for your order
+
+### Product Detail
+https://example.com/product/:slug
+Product Details - COLONY X
+
+### Category
+https://example.com/category/:slug
+Products - COLONY X
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
